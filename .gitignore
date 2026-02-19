@@ -1,0 +1,33 @@
+# Bundler/Rubygems
+*.gem
+.bundle
+Gemfile.lock
+pkg/
+vendor/bundle
+
+# RSpec
+.rspec_status
+coverage/
+
+# IDE
+.idea/
+*.swp
+*.swo
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Documentation
+doc/
+.yardoc/
+
+# Temporary files
+tmp/
+*.tmp
+*.log
